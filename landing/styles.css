@@ -1,0 +1,101 @@
+:root {
+  --bg: #0d0d0d;
+  --text: #f5f5f5;
+  --muted: #9a9a9a;
+  --border: #3a3a3a;
+  --btn-bg: #141414;
+  --btn-hover: #1f1f1f;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a { color: inherit; }
+
+#sky, #planet {
+  position: fixed;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+#sky { top: 0; height: 100%; }
+#planet { bottom: 0; height: 40vh; }
+
+.hero {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 16px 28vh;
+  text-align: center;
+}
+
+.mark { width: 64px; height: 64px; color: var(--text); margin-bottom: 40px; }
+
+h1 {
+  margin: 0 0 40px;
+  font-size: clamp(44px, 7vw, 76px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 240px;
+}
+
+.btn {
+  display: block;
+  padding: 9px 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--btn-bg);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s;
+}
+.btn:hover { background: var(--btn-hover); border-color: #555; }
+
+.btn-primary { background: var(--text); border-color: var(--text); color: #111; }
+.btn-primary:hover { background: #dcdcdc; border-color: #dcdcdc; }
+
+.btn:focus-visible, .quiet:focus-visible, .legal a:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+.quiet {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: none;
+}
+.quiet:hover { color: var(--text); }
+
+.legal {
+  margin: 40px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.legal a { color: var(--text); text-underline-offset: 2px; }
