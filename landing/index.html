@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taskline</title>
+  <meta name="description" content="Agents ship the code. You review it.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <main class="hero">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+      <rect x="4" y="4" width="18" height="40" rx="2" fill="currentColor"/>
+      <g fill="currentColor">
+        <rect x="26" y="4" width="4" height="4"/><rect x="34" y="4" width="4" height="4"/><rect x="42" y="4" width="2" height="4"/>
+        <rect x="30" y="12" width="4" height="4"/><rect x="38" y="12" width="4" height="4"/>
+        <rect x="26" y="20" width="4" height="4"/><rect x="34" y="20" width="4" height="4"/>
+        <rect x="30" y="28" width="4" height="4"/><rect x="38" y="28" width="4" height="4"/>
+        <rect x="26" y="36" width="4" height="4"/><rect x="34" y="36" width="4" height="4"/>
+      </g>
+    </svg>
+
+    <h1>Agents ship.<br>You review.</h1>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="#get-started">Get started</a>
+      <a class="btn" href="#docs">Read the docs</a>
+      <a class="btn" href="#demo">Watch a demo</a>
+    </div>
+
+    <a class="quiet" href="#tour">Look around first</a>
+
+    <p class="legal">By continuing, you agree to the <a href="#terms">Terms</a> and the <a href="#privacy">Privacy Policy</a>.</p>
+  </main>
+
+  <canvas id="planet" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
